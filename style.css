@@ -97,7 +97,7 @@ section{
 }
 
 .hero h1{
-    font-size:clamp(77px, 9vw, 96px)
+    font-size:clamp(57px, 9vw, 96px)
 }
 .hero-p{
     font-size: clamp(12px, 11vw, 19px);
@@ -127,7 +127,7 @@ font-size: 18px;
 .hero-img{
  
   
-  left: clamp(270px, 31vw , 350px);
+  left: clamp(200px, 31vw , 350px);
 
 }
 .side-col-image{
